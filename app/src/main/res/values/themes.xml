@@ -1,0 +1,9 @@
+<resources>
+    <color name="ic_bg">#FF0B0B16</color>
+    <style name="NeonTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ic_bg</item>
+        <item name="android:colorAccent">#FF00E5FF</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
